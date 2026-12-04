@@ -1,7 +1,7 @@
 # azure-databrick-medallion-architecture-retail
 
 # End-to-End Retail Data Engineering Project
-### Complete Implementation Guide, Configuration Steps, Troubleshooting, and Results
+### Complete Implementation, Configuration, Troubleshooting, and Results
 
 **Technology Stack:** Azure Data Factory, Azure Data Lake Storage Gen2, Azure SQL Database, Azure Databricks, Unity Catalog, Delta Lake, PySpark, Databricks SQL, and Power BI.
 
